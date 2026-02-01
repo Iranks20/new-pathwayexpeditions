@@ -44,7 +44,7 @@ const activities = [
 ];
 
 // Cloudinary sequences for activity sliders (explicit lists provided by user)
-const cloudSequences: Record<string, string[]> = {
+export const cloudSequences: Record<string, string[]> = {
   "Nature Walks": [
     "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766341050/nature_walks_8_oikvsq.jpg",
     "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766341020/nature_walks_19_dnptus.jpg",
@@ -178,6 +178,28 @@ const cloudSequences: Record<string, string[]> = {
   ],
 
     "Wildlife Safaris": [
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960909/Niki_on_waterbuck_iips41.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960909/Lion_tree_house_deugg3.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960910/Underneath_the_pride_vk5jga.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960910/Siblings_in_fig_ky2qjl.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960908/Lion_cubs_off_camera_light_y18odt.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960873/Julia_yawning_sarhb9.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960807/Jacob_looking_up_blakme.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960762/Jacob_in_fig_tree_Ishasha_enzp8i.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960712/In_the_trees_htx1d4.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960605/In_the_trees_with_the_lions_zgpbtu.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960600/In_the_trees_3_sldlbf.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960600/In_the_trees_1_a0kw1w.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960458/First_climb_fclow0.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960457/Eye_level_with_cubs_lhjtr1.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960456/Euphorbia_lion_uxybgj.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960456/Cubs_on_waterbuck_egnnmi.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960455/Cubs_at_twilight_nngvw6.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960454/Cub_in_the_branches_tpumbo.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960420/A_lion_cub_rests_in_the_branches_of_a_poisonous_candelabra_tree_in_Uganda_s_Queen_Elizabeth_National_Park_a2d9ub.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960418/Brothers_in_the_canopy_alfdg4.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960416/Chuma_aleaed.jpg",
+    "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960416/Above_me_zxx7hh.jpg",
     "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766338865/wildlife_33_vq2dgg.jpg",
     "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766338844/wildlife_28_e8oa1k.jpg",
     "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766338841/wildlife_34_r9ewoc.jpg",

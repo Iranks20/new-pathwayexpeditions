@@ -25,7 +25,7 @@ const gorilla6 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766339365/
 const gorilla7 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766339364/gorilla_5_pwi1df.jpg";
 
 // 13 Day Uganda Adventure - Cloudinary fallbacks
-const uganda13_1 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340963/nature_walks_6_i6mprd.jpg";
+const uganda13_1 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960909/Niki_on_waterbuck_iips41.jpg";
 const uganda13_2 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340944/nature_walks_3_edkqjc.jpg";
 const uganda13_3 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340944/nature_walks_1_z3f1q3.jpg";
 const uganda13_4 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340943/nature_walks_5_ajbevw.jpg";
@@ -60,7 +60,7 @@ const vic5 = "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340701/boat
 const vic6 = vic1;
 const vic7 = vic2;
 
-const allTours = [
+export const allTours = [
   {
     title: "Cultural Heritage Tour",
     location: "Central Uganda",
@@ -99,9 +99,9 @@ const allTours = [
     location: "Multiple Destinations, Uganda",
     duration: "13 Days",
     price: 6495,
-    image: "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340963/nature_walks_6_i6mprd.jpg",
+    image: "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960909/Niki_on_waterbuck_iips41.jpg",
     images: [
-      "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340963/nature_walks_6_i6mprd.jpg",
+      "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1769960909/Niki_on_waterbuck_iips41.jpg",
       "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340944/nature_walks_3_edkqjc.jpg",
       "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340944/nature_walks_1_z3f1q3.jpg",
       "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766340943/nature_walks_5_ajbevw.jpg",

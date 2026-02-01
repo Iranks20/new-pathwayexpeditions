@@ -30,8 +30,10 @@ export interface VehicleData {
   rating?: number;
   reviewCount?: number;
   availability?: "available" | "limited" | "unavailable";
+  objectPositionY?: number;
+  imageScale?: number;
   bookedDates?: string[]; // ISO date strings of booked dates
-}
+}  
 
 interface VehicleCardProps {
   vehicle: VehicleData;
@@ -52,7 +54,9 @@ export default function VehicleCard({ vehicle }: VehicleCardProps) {
     image,
     features,
     addOns,
-  } = vehicle;
+    objectPositionY,
+    imageScale,
+  } = vehicle; 
 
   return (
     <>
@@ -63,12 +67,16 @@ export default function VehicleCard({ vehicle }: VehicleCardProps) {
           : "hover-elevate"
       )} data-testid={`card-vehicle-${name.toLowerCase().replace(/\s+/g, "-")}`}>
         <div className="relative h-40 sm:h-48 bg-muted overflow-hidden">
-          <OptimizedImage 
-            src={image} 
-            alt={name}
-            widthHint={800}
-            className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
-          />
+          <div className="absolute inset-0" style={{ transform: `scale(${imageScale ?? 1})`, transformOrigin: 'center center' }}>
+            <OptimizedImage 
+              src={image} 
+              alt={name}
+              widthHint={800}
+              objectPosition="center"
+              objectPositionY={objectPositionY}
+              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
           <div className="absolute top-2 left-2 sm:top-4 sm:left-4 flex flex-col gap-2">
             <Badge variant="default" className="shadow-md text-xs">{category}</Badge>
             {vehicle.availability && (

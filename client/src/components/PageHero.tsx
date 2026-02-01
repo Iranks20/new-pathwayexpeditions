@@ -13,6 +13,7 @@ interface PageHeroProps {
   subtitle: string;
   backgroundImage?: string;
   backgroundVideo?: string;
+  backgroundPositionY?: number;
   primaryCta?: Cta;
   secondaryCta?: Cta;
 }
@@ -22,6 +23,7 @@ export default function PageHero({
   subtitle,
   backgroundImage,
   backgroundVideo,
+  backgroundPositionY,
   primaryCta,
   secondaryCta,
   backgroundVideoParallax = 0.7,
@@ -87,7 +89,10 @@ export default function PageHero({
           </div>
         </>
       ) : backgroundImage ? (
-        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${backgroundImage})` }} />
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${backgroundImage})`, backgroundPosition: backgroundPositionY !== undefined ? `center ${backgroundPositionY}%` : undefined }}
+        />
       ) : null}
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
 

@@ -12,6 +12,7 @@ import TermsAndConditionsPage from "@/pages/TermsAndConditions";
 import DestinationsPage from "@/pages/Destinations";
 import AboutPage from "@/pages/About";
 import ContactPage from "@/pages/Contact";
+import AssetsPage from "@/pages/Assets";
 
 function Router() {
   return (
@@ -22,6 +23,7 @@ function Router() {
       <Route path="/car-hire/rates" component={CarHireRatesPage} />
       <Route path="/destinations" component={DestinationsPage} />
       <Route path="/about" component={AboutPage} />
+      <Route path="/assets" component={AssetsPage} />
       <Route path="/contact" component={ContactPage} />
       <Route path="/terms-and-conditions" component={TermsAndConditionsPage} />
       <Route component={NotFound} />

@@ -27,12 +27,12 @@ const destinations = [
   {
     name: "Eastern Uganda",
     description: "Discover Mount Elgon and the source of the Nile River.",
-    image: "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766399388/eastern_er2hzf.jpg"
+    image: "https://res.cloudinary.com/dnjdl9nuo/video/upload/v1769966351/20370503-hd_1920_1080_30fps_hvjky5.mp4"
   },
   {
     name: "Northern Uganda",
     description: "Home of the majestic gorillas and breathtaking rolling hills.",
-    image: "https://res.cloudinary.com/dnjdl9nuo/image/upload/v1766399390/northern_sen4qp.jpg"
+    image: "https://res.cloudinary.com/dnjdl9nuo/video/upload/v1766324563/samples/elephants.mp4"
   }
 ];
 

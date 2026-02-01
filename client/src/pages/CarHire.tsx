@@ -19,6 +19,7 @@ export default function CarHirePage() {
           title="Car Hire Services"
           subtitle="Reliable, comfortable vehicles for safaris, business, and city trips."
           backgroundImage={carHero}
+          backgroundPositionY={76}
           primaryCta={{ label: "View Rates", href: "/car-hire/rates" }}
           secondaryCta={{ label: "View Vehicles", href: "#vehicles" }}
         />

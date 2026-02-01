@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -11,6 +11,7 @@ interface HeaderProps {
 export default function Header({ forceDark = false }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [location] = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,6 +28,7 @@ export default function Header({ forceDark = false }: HeaderProps) {
     { name: "Car Hire Rates", href: "/car-hire/rates" },
     { name: "Destinations", href: "/destinations" },
     { name: "About Us", href: "/about" },
+    { name: "Assets", href: "/assets" },
     { name: "Contact", href: "/contact" },
   ];
 
@@ -67,20 +69,24 @@ export default function Header({ forceDark = false }: HeaderProps) {
           </div>
 
           <nav className="hidden md:flex items-center gap-1">
-            {navigation.map((item) => (
-              <Button
-                key={item.name}
-                variant="ghost"
-                asChild
-                className={cn(
-                  "text-sm font-medium transition-colors",
-                  useDark ? "text-foreground" : "text-white hover:bg-white/10"
-                )}
-                data-testid={`link-nav-${item.name.toLowerCase().replace(/\s+/g, "-")}`}
-              >
-                <Link href={item.href}>{item.name}</Link>
-              </Button>
-            ))}
+            {navigation.map((item) => {
+              const active = location === item.href || (item.href !== '/' && location.startsWith(item.href));
+              return (
+                <Button
+                  key={item.name}
+                  variant="ghost"
+                  asChild
+                  className={cn(
+                    "text-sm font-medium transition-colors",
+                    useDark ? "text-foreground" : "text-white hover:bg-white/10",
+                    active ? "bg-white/10 text-primary" : ""
+                  )}
+                  data-testid={`link-nav-${item.name.toLowerCase().replace(/\s+/g, "-")}`}
+                >
+                  <Link href={item.href}>{item.name}</Link>
+                </Button>
+              );
+            })}
           </nav>
 
           <div className="hidden md:flex items-center gap-4">
@@ -120,17 +126,20 @@ export default function Header({ forceDark = false }: HeaderProps) {
       {mobileMenuOpen && (
         <div className="md:hidden border-t bg-background/98 backdrop-blur-md">
           <div className="px-4 py-4 space-y-2">
-            {navigation.map((item) => (
-              <Link
-                key={item.name}
-                href={item.href}
-                className="block px-4 py-2 text-sm font-medium rounded-md hover-elevate"
-                onClick={() => setMobileMenuOpen(false)}
-                data-testid={`link-mobile-${item.name.toLowerCase().replace(/\s+/g, "-")}`}
-              >
-                {item.name}
-              </Link>
-            ))}
+            {navigation.map((item) => {
+              const active = location === item.href || (item.href !== '/' && location.startsWith(item.href));
+              return (
+                <Link
+                  key={item.name}
+                  href={item.href}
+                  className={cn("block px-4 py-2 text-sm font-medium rounded-md hover-elevate", active ? "bg-primary/10 text-primary" : "")}
+                  onClick={() => setMobileMenuOpen(false)}
+                  data-testid={`link-mobile-${item.name.toLowerCase().replace(/\s+/g, "-")}`}
+                >
+                  {item.name}
+                </Link>
+              );
+            })}
             <div className="pt-4 border-t space-y-2">
               <a href="tel:+256753904064" className="flex items-center gap-2 px-4 py-2 text-sm" data-testid="link-mobile-phone">
                 <Phone className="h-4 w-4" />

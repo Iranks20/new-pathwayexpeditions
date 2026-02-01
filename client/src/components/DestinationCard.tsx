@@ -29,7 +29,7 @@ export default function DestinationCard({ name, description, image }: Destinatio
         />
       ) : (
         <div className="absolute inset-0">
-          <OptimizedImage src={image} alt={name} widthHint={1200} className="w-full h-full" />
+          <OptimizedImage src={image} alt={name} widthHint={1200} objectPosition="center" className="w-full h-full object-cover" />
         </div>
       )}
 
